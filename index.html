@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Luciano Meza, diseño y desarrollo web</title>
-<meta name="claude:search" content="Portfolio web de Luciano Meza, diseño y desarrollo. Muestra tres sitios publicados con un control que los pasa de celular a computadora, sobre fondo azul.">
-<meta name="description" content="Portfolio de Luciano Meza. Diseño landings, sitios e interfaces, y los programo. Tres proyectos publicados para ver funcionando.">
+<meta name="claude:search" content="Portfolio web de Luciano Meza, diseño y desarrollo. Muestra tres proyectos publicados con un control que los pasa de celular a computadora, cómo trabaja y una sección sobre él, sobre fondo azul.">
+<meta name="description" content="Portfolio de Luciano Meza. Diseño y programo sitios, tiendas online y sistemas web autoadministrables. Tres proyectos publicados para ver funcionando.">
 <meta property="og:title" content="Luciano Meza, diseño y desarrollo web">
-<meta property="og:description" content="Landings, sitios e interfaces. Tres proyectos publicados para ver funcionando.">
+<meta property="og:description" content="Sitios, tiendas online y sistemas web. Tres proyectos publicados para ver funcionando.">
 <meta name="theme-color" content="#2a3fe5">
 <link rel="icon" href="favicon.svg">
 <link rel="preload" href="anybody.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,7 +30,7 @@ h1,h2,h3{font-family:Anybody,sans-serif;font-weight:800;line-height:1;letter-spa
 .hero nav div{display:flex;gap:24px}
 .hero nav a{text-decoration:none;padding-block:6px}
 .hero nav a:hover{text-decoration:underline}
-h1{font-size:clamp(36px,7.4vw,108px);line-height:.95;margin:clamp(16px,2.4vw,34px) 0 clamp(28px,3.4vw,48px);font-stretch:var(--ancho,110%);white-space:nowrap}
+h1{font-size:clamp(32px,6.5vw,96px);line-height:.95;margin:clamp(16px,2.4vw,34px) 0 clamp(28px,3.4vw,48px);font-stretch:var(--ancho,110%);white-space:nowrap}
 h1 span{display:block}
 .demo{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,2.1fr);gap:clamp(28px,5vw,80px);align-items:start}
 .intro p{max-width:36ch;font-size:20px}
@@ -60,6 +60,7 @@ h2{font-size:clamp(34px,5vw,68px);font-stretch:120%}
 .proy h3{font-size:clamp(32px,4.2vw,58px);font-stretch:85%;margin-bottom:18px}
 .proy p{max-width:52ch}
 .proy p+p{margin-top:14px}
+.hice{color:var(--gris);font-size:16px}
 .que{font-size:22px;line-height:1.4;font-weight:500}
 .links{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:26px;font-weight:600;color:var(--azul)}
 .foto{border-radius:20px;height:clamp(360px,42vw,560px);display:flex;justify-content:center;overflow:hidden}
@@ -76,15 +77,20 @@ dd{margin:4px 0 0;max-width:58ch}
 
 footer{background:var(--tinta);color:#fff;padding-block:clamp(56px,7vw,100px)}
 footer h2{margin-bottom:22px}
+.pie{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(40px,6vw,96px)}
+footer p+p{margin-top:14px}
+.contacto{align-items:center}
+.btn{background:var(--sol);color:var(--tinta);text-decoration:none;padding:13px 22px;border-radius:30px}
+.btn:hover{background:#fff}
 footer p{max-width:50ch;font-size:20px}
 .contacto{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:28px;font-size:22px;font-weight:600}
 
 @media(max-width:480px){.nm{display:none}.contacto{font-size:19px}}
 @media(max-width:820px){
  body{font-size:17px}
- .demo,.proy,.como .wrap{grid-template-columns:minmax(0,1fr)}
+ .demo,.proy,.como .wrap,.pie{grid-template-columns:minmax(0,1fr)}
  .proy .foto{order:-1}
- h1{font-size:9vw}
+ h1{font-size:7.9vw}
  .sitios{margin-top:22px}
  .sitios div{display:flex;flex-wrap:wrap;gap:8px}
  .sitios label,.sitios label:last-child{border:1px solid #ffffff80;border-radius:8px;overflow:hidden}
@@ -98,10 +104,10 @@ footer p{max-width:50ch;font-size:20px}
 <header class="hero">
  <div class="wrap">
   <nav aria-label="Principal"><a href="#">Luciano Meza</a><div><a href="#proyectos">Proyectos</a><a href="#como" class="nm">Cómo trabajo</a><a href="#contacto">Contacto</a></div></nav>
-  <h1><span>Diseño webs que</span><span>se adaptan</span></h1>
+  <h1><span>Diseño y programo</span><span>productos web</span></h1>
   <div class="demo">
    <div class="intro">
-    <p>Hago landings, sitios e interfaces. Los diseño y también los programo, así que lo que ves en la propuesta es lo que se publica.</p>
+    <p>Soy Luciano Meza. Hago sitios, tiendas online y sistemas web: los diseño, los programo y los dejo funcionando, listos para que el cliente los maneje solo.</p>
     <fieldset class="sitios"><legend>Elegí un sitio y mové el control</legend><div>
      <label><input type="radio" name="s" value="redonda" checked><span>La Redonda</span></label>
      <label><input type="radio" name="s" value="snappy"><span>Snappy</span></label>
@@ -123,25 +129,28 @@ footer p{max-width:50ch;font-size:20px}
  <h2>Tres proyectos publicados</h2>
  <article class="proy">
   <div><h3>La Redonda</h3>
-   <p class="que">Turnos y torneos para complejos de fútbol, pádel, vóley y tenis.</p>
-   <p>La landing le habla al dueño del complejo, que hoy coordina todo por chat: por eso el título es “Más cancha. Menos WhatsApp”. Adentro, cada complejo tiene su propia página con sus colores, donde el jugador elige horario y reserva desde el celular.</p>
-   <p>Identidad, landing, plantillas públicas, panel de gestión y desarrollo.</p>
+   <p class="que">Sistema de turnos y torneos para complejos de fútbol, pádel, vóley y tenis.</p>
+   <p>Cada complejo tiene su propia página, con su logo y sus colores, donde los jugadores reservan un horario, pagan la seña y se anotan en torneos desde el celular, sin escribir por WhatsApp.</p>
+   <p>El dueño maneja todo desde su panel: canchas, precios, agenda, torneos con fixture y tabla automáticos, cantina y caja. Los resultados se cargan en vivo desde la cancha con una app Android.</p>
+   <p class="hice">Identidad, landing, plantillas, panel de gestión, app y desarrollo.</p>
    <div class="links"><a href="https://www.laredonda.app">Ver laredonda.app</a></div></div>
   <div class="foto cel r"><img src="redonda-app.webp" width="480" height="980" loading="lazy" alt="Página de un complejo en el celular, con los horarios libres y el botón Reservar mi cancha"></div>
  </article>
  <article class="proy">
   <div><h3>Snappy</h3>
-   <p class="que">Menú digital con QR, pedidos y reservas para locales gastronómicos.</p>
-   <p>Se usa parado, con una mano y con hambre. El menú va directo a la foto, el precio y el botón de sumar. Cada local elige entre varias plantillas, y tiene un panel para cambiar precios y seguir los pedidos.</p>
-   <p>Marca, landing, plantillas de menú, panel y desarrollo.</p>
+   <p class="que">Menú digital con QR, pedidos y reservas para restaurantes, heladerías, kioscos y dietéticas.</p>
+   <p>El cliente escanea el QR de la mesa o abre el link, elige y pide desde el celular. El pedido entra al panel del local, que puede cobrarlo con Mercado Pago y calcular el envío según la zona.</p>
+   <p>Cada local carga sus productos, fotos y precios y elige el diseño de su menú entre varias plantillas. Si cambia un precio, lo cambia él en un minuto.</p>
+   <p class="hice">Marca, landing, plantillas de menú, panel y desarrollo.</p>
    <div class="links"><a href="https://snappy.uno">Ver snappy.uno</a><a href="https://snappy.uno/snappy-demo">Abrir un menú de ejemplo</a></div></div>
   <div class="foto cel s"><img src="snappy-menu.webp" width="486" height="800" loading="lazy" alt="Menú de una hamburguesería en el celular, con fotos, precios y botones para sumar productos"></div>
  </article>
  <article class="proy">
   <div><h3>Tamalu</h3>
-   <p class="que">Tienda online de cuadros impresos en chapa de aluminio.</p>
-   <p>Comprar un cuadro sin verlo genera dudas. La tienda las resuelve con un probador: subís tu foto, elegís tamaño y material, y la ves colgada antes de pagar.</p>
-   <p>Diseño de la tienda, probador, carrito, pagos y panel de administración.</p>
+   <p class="que">Tienda online de cuadros impresos en chapa de aluminio, hecha para administrarse sola.</p>
+   <p>Desde su panel, el negocio carga los diseños, productos, fotos, precios y stock, y sigue cada pedido. No tiene que pedirme cambios para sumar un cuadro nuevo o subir un precio.</p>
+   <p>El comprador también arma lo suyo: sube su propia foto, elige tamaño y material, la ve colgada en un probador y paga online.</p>
+   <p class="hice">Diseño de la tienda, probador, carrito, pagos y panel de administración.</p>
    <div class="links"><a href="https://www.tamalu.site">Ver tamalu.site</a></div></div>
   <div class="foto llena"><img src="tamalu-foto.webp" width="481" height="506" loading="lazy" alt="Living con dos cuadros de aluminio colgados en la pared"></div>
  </article>
@@ -150,18 +159,22 @@ footer p{max-width:50ch;font-size:20px}
 <section class="como" id="como"><div class="wrap">
  <h2>Cómo trabajo</h2>
  <dl>
-  <div><dt>Empiezo por qué tiene que lograr la página</dt><dd>Quién entra, desde dónde y qué queremos que haga. De ahí salen el título, el orden y el botón principal.</dd></div>
-  <div><dt>Diseño en el navegador</dt><dd>Muestro avances en un link que se abre en el celular, con textos reales. Se corrige sobre algo que ya funciona.</dd></div>
-  <div><dt>La dejo publicada</dt><dd>Dominio, formularios, medición y pagos con Mercado Pago si hacen falta.</dd></div>
+  <div><dt>Asesoro antes de diseñar</dt><dd>Vemos qué necesita lograr la web, quién la va a usar y qué conviene dejar afuera. A veces lo mejor es algo más simple de lo que se pensó al principio.</dd></div>
+  <div><dt>Trabajo con inteligencia artificial</dt><dd>Uso Claude todos los días para investigar, armar prototipos y programar. Eso me deja entregar mucho más rápido. Cada decisión y cada revisión las hago yo.</dd></div>
+  <div><dt>Muestro avances reales</dt><dd>Comparto un link que se abre en el celular, con los textos de verdad. Las correcciones se hacen sobre algo que ya funciona.</dd></div>
+  <div><dt>Entrego webs autoadministrables</dt><dd>Productos, fotos, precios y textos se cargan desde un panel simple, sin depender de mí. La dejo publicada, con dominio, formularios y pagos con Mercado Pago si hacen falta.</dd></div>
   <div><dt>Herramientas</dt><dd>HTML, CSS, Next.js, Tailwind, Supabase y Vercel. También trabajé con Figma y WordPress. Uso Lovable y Claude Code para prototipar y programar más rápido.</dd></div>
  </dl>
 </div></section>
 </main>
 
-<footer id="contacto"><div class="wrap">
- <h2>Luciano Meza</h2>
- <p>Diseño y desarrollo web desde Mercedes, Buenos Aires. Tomo trabajos freelance por proyecto.</p>
- <div class="contacto"><a href="https://wa.me/5492324694045?text=Hola%20Luciano%2C%20vi%20tu%20portfolio">WhatsApp 2324 694045</a><a href="mailto:luciano.me@outlook.com.ar">luciano.me@outlook.com.ar</a></div>
+<footer id="contacto"><div class="wrap pie">
+ <div><h2>Sobre mí</h2>
+  <p>Soy Luciano Meza. Además de hacer webs para otros, creo y mantengo mis propios productos. La Redonda y Snappy ya están publicados y en uso.</p>
+  <p>Tener productos propios me obliga a pensar en lo que pasa después de publicar: que se entienda rápido, que cargue bien en el celular y que quien lo usa pueda manejarlo sin llamarme.</p></div>
+ <div><h2>Contacto</h2>
+  <p>Si tenés un proyecto o una idea, escribime.</p>
+  <div class="contacto"><a class="btn" href="https://wa.me/5492324694045?text=Hola%20Luciano%2C%20vi%20tu%20portfolio">Escribime por WhatsApp</a><a href="mailto:luciano.me@outlook.com.ar">luciano.me@outlook.com.ar</a></div></div>
 </div></footer>
 
 <script>
